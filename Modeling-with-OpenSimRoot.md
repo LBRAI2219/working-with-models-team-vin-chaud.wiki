@@ -1,3 +1,5 @@
+
+***
 # Welcome to the working-with-models-team-vin-chaud wiki!
 Here we're going to explain how to prepare your input files and run OpenSimRoot with it.
 
@@ -5,7 +7,7 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
 
 runBean.xml 
 * templates/plantTemplateFullModel.xml 
-- test
+    test
 * templates/plantTemplate.IncludeGeometry.xml
 * templates/plantTemplate.IncludeDryweight.xml
 * templates/plantTemplate.IncludeNitrateBC.xml
