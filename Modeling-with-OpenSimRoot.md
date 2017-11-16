@@ -5,7 +5,7 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
 
 runBean.xml 
 * templates/plantTemplateFullModel.xml 
-** test
+- test
 * templates/plantTemplate.IncludeGeometry.xml
 * templates/plantTemplate.IncludeDryweight.xml
 * templates/plantTemplate.IncludeNitrateBC.xml
