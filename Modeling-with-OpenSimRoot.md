@@ -1,4 +1,24 @@
 # Welcome to the working-with-models-team-vin-chaud wiki!
 Here we're going to explain how to prepare your input files and run OpenSimRoot with it.
 
-## Table of contents
+## Arborescence des fichiers .xml
+
+runBean.xml 
+* templates/plantTemplateFullModel.xml 
+** test
+* templates/plantTemplate.IncludeGeometry.xml
+* templates/plantTemplate.IncludeDryweight.xml
+* templates/plantTemplate.IncludeNitrateBC.xml
+* templates/plantTemplate.IncludePotassium3D.xml
+* templates/plantTemplate.IncludeRootHairs.xml
+* templates/plantTemplate.IncludeNitrateBasic.xml
+* templates/plantTemplate.IncludeWaterModule.xml
+* templates/plantTemplate.IncludeNitrate3D.xml
+* templates/plantTemplate.IncludePotassium3D.xml
+* templates/configurationCarbon.xml
+* templates/plantTemplate.IncludeRootLengthProfile.xml
+* templates/plantTemplate.IncludeAerenchyma.xml
+* templates/plantTemplate.IncludeStress.xml
+* environments/Rocksprings/Rocksprings-bean.xml
+* environments/pots/pot.xml
+* plantParameters/Bean/Carioca/carioca.xml 
