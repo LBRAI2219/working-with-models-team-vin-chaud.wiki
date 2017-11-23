@@ -6,7 +6,8 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
 ## Arborescence des fichiers .xml
 
 runBean.xml 
-* templates/plantTemplateFullModel.xml 
+- templates/plantTemplateFullModel.xml 
+    - hfuzergfb 
 * templates/plantTemplate.IncludeGeometry.xml
 * templates/plantTemplate.IncludeDryweight.xml
 * templates/plantTemplate.IncludeNitrateBC.xml
