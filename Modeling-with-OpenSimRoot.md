@@ -7,15 +7,17 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
 
 runBean.xml 
 - templates/plantTemplateFullModel.xml 
-    - hfuzergfb 
-* templates/plantTemplate.IncludeGeometry.xml
-* templates/plantTemplate.IncludeDryweight.xml
-* templates/plantTemplate.IncludeNitrateBC.xml
+    - Simulation de l'architecture (direction de croissance, racines latérales)
+    - **sibling??**
+- templates/plantTemplate.IncludeGeometry.xml
+- templates/plantTemplate.IncludeDryweight.xml
+- templates/plantTemplate.IncludeNitrateBC.xml
 * templates/plantTemplate.IncludePotassium3D.xml
 * templates/plantTemplate.IncludeRootHairs.xml
 * templates/plantTemplate.IncludeNitrateBasic.xml
 * templates/plantTemplate.IncludeWaterModule.xml
 * templates/plantTemplate.IncludeNitrate3D.xml
+   - Mouvements de nitrates dans le sol
 * templates/plantTemplate.IncludePotassium3D.xml
 * templates/configurationCarbon.xml
 * templates/plantTemplate.IncludeRootLengthProfile.xml
