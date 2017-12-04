@@ -20,7 +20,15 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
          - data points
     - Simulation de l'architecture (direction de croissance, racines latérales), rassemble les différents modèles?
 - `templates/plantTemplate.IncludeGeometry.xml`
-   - 
+   - plant
+       - applique une fonction et sort une variable avec son unité (ex: root length)??
+   - shoot
+       - rien
+   - hypocotyl
+       - plusieurs fonctions appliquées 
+   - sibling roots
+       - plusieurs fonctions appliquées (les mêmes que pour "hypocotyl")
+   - datapoints
 - `templates/plantTemplate.IncludeDryweight.xml`
 - `templates/plantTemplate.IncludeNitrateBC.xml`
 - `templates/plantTemplate.IncludePotassium3D.xml`
