@@ -48,29 +48,32 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
    - datapoints
        - root segment dry weigth
 - `templates/plantTemplate.IncludeNitrateBasic.xml`
-   - plant
-   - shoot
-   - hypocotyl
-   - sibling roots
-   - datapoints
-- `templates/plantTemplate.IncludeNitrateBC.xml`
-   - path = plant template
+   - path = template
       - plant
       - shoot
       - hypocotyl
       - sibling roots
       - datapoints
+- `templates/plantTemplate.IncludeNitrateBC.xml`
+   - path = template
+      - plant
+      - shoot
+      - hypocotyl
+      - sibling roots
+      - datapoints
+    - différence avec basic: ajout du stress
 - `templates/plantTemplate.IncludeNitrate3D.xml`
    - path = soil
        - caractérise les nitrates dans le sol
    - path = plant
        - sum of nutrients uptakes
-   - path = plant template
+   - path = template
       - plant
       - shoot
       - hypocotyl
       - sibling roots
       - datapoints
+   - différence avec BC: ajout de la fixation de l'azote et du sol
 - `templates/plantTemplate.IncludeRootHairs.xml`
 - `templates/plantTemplate.IncludeWaterModule.xml`
 - `templates/plantTemplate.IncludeRootLengthProfile.xml`
