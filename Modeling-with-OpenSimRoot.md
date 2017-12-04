@@ -52,14 +52,18 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
       - plant
       - shoot
       - hypocotyl
+          - simulalink: prend une même valeur pour toutes les uptakes? -> pas cohérent avec 3D
       - sibling roots
+          - même chose que hypocotyl
       - datapoints
 - `templates/plantTemplate.IncludeNitrateBC.xml`
    - path = template
       - plant
       - shoot
       - hypocotyl
+           - précise les uptakes en fonction des endroits
       - sibling roots
+          - même chose que hypocotyl
       - datapoints
     - différence avec basic: ajout du stress
 - `templates/plantTemplate.IncludeNitrate3D.xml`
@@ -71,7 +75,9 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
       - plant
       - shoot
       - hypocotyl
+          - fusionne basic et bc (simulalink + uptakes)
       - sibling roots
+          - 
       - datapoints
    - différence avec BC: ajout de la fixation de l'azote et du sol
 - `templates/plantTemplate.IncludeRootHairs.xml`
