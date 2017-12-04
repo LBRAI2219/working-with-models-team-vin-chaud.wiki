@@ -65,7 +65,6 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
       - sibling roots
           - même chose que hypocotyl
       - datapoints
-    - différence avec basic: ajout du stress
 - `templates/plantTemplate.IncludeNitrate3D.xml`
    - path = soil
        - caractérise les nitrates dans le sol
@@ -77,13 +76,20 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
       - hypocotyl
           - fusionne basic et bc (simulalink + uptakes)
       - sibling roots
-          - 
       - datapoints
-   - différence avec BC: ajout de la fixation de l'azote et du sol
 - `templates/plantTemplate.IncludeRootHairs.xml`
 - `templates/plantTemplate.IncludeWaterModule.xml`
-- `templates/plantTemplate.IncludeRootLengthProfile.xml`
+   - sol: model SWMS
+   - plants
+       - différentes fonctions sur l'eau
+   - shoot
+       - transpiration
+   - hypocotyl
+   - datapoints : utilise SWMS (backward euler) pour calculer le volume d'eau à la surface des racines
 - `templates/plantTemplate.IncludeStress.xml`
+   - active la fonction stress factor et l'applique à différents niveaux (photosynthèse, croissance, respiration,...)
 - `environments/Rocksprings/Rocksprings-bean.xml`
+
 - `environments/pots/pot.xml`
+
 - `plantParameters/Bean/Carioca/carioca.xml` 
