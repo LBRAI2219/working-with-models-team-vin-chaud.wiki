@@ -16,7 +16,7 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
          - plant 
          - shoot
          - hypocotyl
-         - sibling roots
+         - sibling roots (racines secondaires?)
          - data points
     - Simulation de l'architecture (direction de croissance, racines latérales), rassemble les différents modèles?
 - `templates/plantTemplate.IncludeGeometry.xml`
@@ -29,7 +29,24 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
    - sibling roots
        - plusieurs fonctions appliquées (les mêmes que pour "hypocotyl")
    - datapoints
+       - même fonctions appliquées (sauf une partie)
 - `templates/plantTemplate.IncludeDryweight.xml`
+   - plant
+       - dry weight of plant, shoot, roots
+       - carbontoDryWeight ratio
+   - shoot
+       - leafs -> surface, surface index, dry weigth
+       - stem dry weight
+       - surface per plant
+   - hypocotyl
+       - autres chemins (growth point)
+       - root segment dry weigth
+       - dry weigth of: root, root system
+   - sibling roots
+       - autre chemin (growth point)
+       - même fonctions qu'hypocotyl
+   - datapoints
+       - root segment dry weigth
 - `templates/plantTemplate.IncludeNitrateBC.xml`
 - `templates/plantTemplate.IncludePotassium3D.xml`
 - `templates/plantTemplate.IncludeRootHairs.xml`
