@@ -1,7 +1,6 @@
 # Tentative de compréhension du stress factor
 ## Extrait de code (src/modules/GrowthRegulation)
-
-` 
+ 
  StressFactor::StressFactor(SimulaDynamic* pSD) :
 		DerivativeBase(pSD) {
 	//impact factor: extract from name
@@ -73,4 +72,4 @@ std::string StressFactor::getName() const {
 DerivativeBase * newInstantiationStressFactor(SimulaDynamic* const pSD) {
 	return new StressFactor(pSD);
 }
- `
+ 
