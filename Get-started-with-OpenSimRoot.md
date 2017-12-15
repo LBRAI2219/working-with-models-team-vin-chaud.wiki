@@ -24,5 +24,5 @@ To have a better view on it, we recomand the use of 'R' to plot the results you 
 - Select a .pvd file (the vtu files have to be in the same folder)
 - Your file appears in the pipeline browser, click on the eye on the left
 - Click on play and watch the result
-
+***
 [Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
