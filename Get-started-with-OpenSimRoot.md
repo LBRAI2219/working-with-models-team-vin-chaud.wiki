@@ -1,3 +1,4 @@
+[Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
 # Installation
 No installation is needed, you just need the executables which are in the [code](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/tree/master/code/OpenSimRoot) directory.
 You can also download it from their [website](https://rootmodels.gitlab.io/OpenSimRoot/).
@@ -24,4 +25,4 @@ To have a better view on it, we recomand the use of 'R' to plot the results you 
 - Your file appears in the pipeline browser, click on the eye on the left
 - Click on play and watch the result
 
-
+[Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
