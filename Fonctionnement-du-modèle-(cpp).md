@@ -1,3 +1,4 @@
+[Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
 Sans aller dans les make files, voici notre compréhension de la structure du modèle C++:
 
 - dossier: OpenSimRoot/src/
