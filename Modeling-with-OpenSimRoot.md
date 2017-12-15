@@ -1,7 +1,5 @@
 
-***
-# Welcome to the working-with-models-team-vin-chaud wiki!
-Here we're going to explain how to prepare your input files and run OpenSimRoot with it.
+[Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
 
 ## Arborescence des fichiers .xml
 
@@ -93,3 +91,6 @@ Here we're going to explain how to prepare your input files and run OpenSimRoot 
 - `environments/pots/pot.xml`
 
 - `plantParameters/Bean/Carioca/carioca.xml` 
+
+***
+[Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
