@@ -6,8 +6,8 @@ You can also download it from their [website](https://rootmodels.gitlab.io/OpenS
 - on windows:  
 Launch the OpenSimRoot.exe and then specify an input file (runBean.xml, runMaize.xml, runStraightRoot.xml)
 - on Linux:  
-Open the terminal and write ./pathToDownload/OpenSimRoot_Linux_x64 -f ./pathToUnzippedArchive/InputFiles/
-runBean.xml
+Open the terminal and write `./pathToDownload/OpenSimRoot_Linux_x64 -f ./pathToUnzippedArchive/InputFiles/`
+`runBean.xml`
 
 # Outputs 
 Your simulation has created several outputs:
