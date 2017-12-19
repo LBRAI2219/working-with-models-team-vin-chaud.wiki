@@ -8,4 +8,4 @@ is more suitable to immobile nutrients such as Phosphorus.
 
 - The 3D function uses the SWMS model. It includes a nutrient fixation function (for the bean) and a soil dimension in contrast with the BC model. It is most suitable for mobile nutrients such has nitrates. 
 
-
+![](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/blob/7b432f608a4edf90e7aeadd82d5fffe374cf468e/outputs/Nitrate_presentation/comp_modules.jpg)
