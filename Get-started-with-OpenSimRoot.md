@@ -25,6 +25,6 @@ To have a better view on it, we recomand the use of 'R' to plot the results you 
 - Your file appears in the pipeline browser, click on the eye on the left
 - Click on play and watch the result
 
-Be aware that you will not see much with paraview. You will have a nice image but nothing more and no comparison possible between various simulation. At this stage, our soil image from simulations do not show something relevant either.
+Be aware that you will not see much with paraview. You will have a nice image, but nothing more and no comparison possible between various simulations. At this stage, our soil image from simulations do not show anything relevant either.
 ***
 [Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
