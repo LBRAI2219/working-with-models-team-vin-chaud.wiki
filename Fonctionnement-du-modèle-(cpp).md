@@ -5,12 +5,12 @@ It is really important for those who are starting to play with this model to und
 
 - dossier: OpenSimRoot/src/
    - cli/
-      - contains the `OpenSimRoot.cpp`file that run the rest.
+      - contains the `OpenSimRoot.cpp`file that runs the rest.
       - user interface (message, warnings, etc)
    - engine/
       - contains the various motors of the simulation(simulabase, simulavariable, etc)
    - export/
-      - create the outputs (3D for paraview, VTU)
+      - creates the outputs (3D for paraview, VTU)
    - import/
       - this is where the xml reader is. We suggest you do not modify this one.  
    - math/
