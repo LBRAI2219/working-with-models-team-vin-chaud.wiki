@@ -91,6 +91,7 @@
 - `environments/pots/pot.xml`
 
 - `plantParameters/Bean/Carioca/carioca.xml` 
+   - Here are the parameters of the plant so if you want to simulate another plant, you should begin here
 
 ***
 [Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
