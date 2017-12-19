@@ -1,33 +1,34 @@
 
 [Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
 
-## Arborescence des fichiers .xml
+##The tree structure of the xml files
 
 `runBean.xml` 
 - `simulationControlParameters.xml` 
     - simulation time
     - optimisation/vitesse du modèle
-    - VTU, VTP? (outputs)
-    - time interval?
+    - VTU, VTP (outputs)
+    - time interval
+
+
 - `templates/plantTemplateFullModel.xml` 
-    - Appel de templates (simulabase)
+    - Call the templates (simulabase)
          - plant 
          - shoot
          - hypocotyl
-         - sibling roots (racines secondaires?)
+         - sibling roots 
          - data points
-    - Simulation de l'architecture (direction de croissance, racines latérales), rassemble les différents modèles?
+    - Simulation of the architecture (growth direction, branching roots),gathers the models
 - `templates/plantTemplate.IncludeGeometry.xml`
    - plant
-       - applique une fonction et sort une variable avec son unité (ex: root length)??
+       - applies a function and generates a variable with its units
    - shoot
-       - rien
    - hypocotyl
-       - plusieurs fonctions appliquées 
+       - various functions 
    - sibling roots
-       - plusieurs fonctions appliquées (les mêmes que pour "hypocotyl")
+       - the same functions as for the hypocotyl
    - datapoints
-       - même fonctions appliquées (sauf une partie)
+       -  the same functions as for the hypocotyl (mostly)
 - `templates/plantTemplate.IncludeDryweight.xml`
    - plant
        - dry weight of plant, shoot, roots
@@ -37,12 +38,12 @@
        - stem dry weight
        - surface per plant
    - hypocotyl
-       - autres chemins (growth point)
+       - other paths (growth point)
        - root segment dry weigth
        - dry weigth of: root, root system
    - sibling roots
-       - autre chemin (growth point)
-       - même fonctions qu'hypocotyl
+       - other paths (growth point)
+       -  the same functions as for the hypocotyl
    - datapoints
        - root segment dry weigth
 - `templates/plantTemplate.IncludeNitrateBasic.xml`
@@ -50,42 +51,40 @@
       - plant
       - shoot
       - hypocotyl
-          - simulalink: prend une même valeur pour toutes les uptakes? -> pas cohérent avec 3D
       - sibling roots
-          - même chose que hypocotyl
       - datapoints
 - `templates/plantTemplate.IncludeNitrateBC.xml`
    - path = template
       - plant
       - shoot
       - hypocotyl
-           - précise les uptakes en fonction des endroits
+           - specifies the uptakes in correlation with the spatial state 
       - sibling roots
-          - même chose que hypocotyl
+          - some as for the hypocotyl
       - datapoints
 - `templates/plantTemplate.IncludeNitrate3D.xml`
    - path = soil
-       - caractérise les nitrates dans le sol
+       - characterizes the nitrates
    - path = plant
        - sum of nutrients uptakes
    - path = template
       - plant
       - shoot
       - hypocotyl
-          - fusionne basic et bc (simulalink + uptakes)
+          - fusion of basic and bc (simulalink + uptakes)
       - sibling roots
       - datapoints
 - `templates/plantTemplate.IncludeRootHairs.xml`
 - `templates/plantTemplate.IncludeWaterModule.xml`
    - sol: model SWMS
    - plants
-       - différentes fonctions sur l'eau
+       - various function about water
    - shoot
        - transpiration
    - hypocotyl
-   - datapoints : utilise SWMS (backward euler) pour calculer le volume d'eau à la surface des racines
+   - datapoints : uses SWMS (backward euler) to calculate the water volume at the root surface
 - `templates/plantTemplate.IncludeStress.xml`
-   - active la fonction stress factor et l'applique à différents niveaux (photosynthèse, croissance, respiration,...)
+   - enables the stress function and applies it at different levels (photosynthesis, growth, respiration,...)
 - `environments/Rocksprings/Rocksprings-bean.xml`
 
 - `environments/pots/pot.xml`
