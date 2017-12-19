@@ -1,5 +1,7 @@
 [Back to Home](https://github.com/LBRAI2219/working-with-models-team-vin-chaud/wiki)  
-Sans aller dans les make files, voici notre compréhension de la structure du modèle C++:
+Without going in the make files, this is the organisation of OpenSimRoot. 
+
+It is really important for those who are starting to play with this model to understand that structure well. 
 
 - dossier: OpenSimRoot/src/
    - cli/
