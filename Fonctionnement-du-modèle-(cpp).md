@@ -5,17 +5,17 @@ It is really important for those who are starting to play with this model to und
 
 - dossier: OpenSimRoot/src/
    - cli/
-      - contient le fichier `OpenSimRoot.cpp` qui fait tourner tout le reste
-      - interface utilisateur (message, warnings, etc)
+      - contains the `OpenSimRoot.cpp`file that run the rest.
+      - user interface (message, warnings, etc)
    - engine/
-      - contient les différents moteurs de simulation (simulabase, simulavariable, etc)
+      - contains the various motors of the simulation(simulabase, simulavariable, etc)
    - export/
-      - crée les outputs (3D pour paraview, VTU)
+      - create the outputs (3D for paraview, VTU)
    - import/
-      - contient le xml reader 
+      - this is where the xml reader is. We suggest you do not modify this one.  
    - math/
-      - modules de calcul matriciel, interpolation,...
+      - modules for matrix calculus, interpolations,...
    - modules/
-      - "mini modèles"
+      - "mini models"
    - tools/
-      - outils divers (temps)
+      - various tools, mostly for the time.
